@@ -15,3 +15,5 @@ def test_ingest_event_changes_culture_vector():
     assert before.shape == after.shape
     assert not (before == after).all()
     os.remove(tmpdb)
+
+    # ----
